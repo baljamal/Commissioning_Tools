@@ -13,10 +13,11 @@ from analysis_tools import YagAlign
 from datetime import datetime
 from ophyd import EpicsSignalRO as SignalRO
 from imager_data import DataHandler
-from cupyx.scipy.interpolate import RegularGridInterpolator
+#from cupyx.scipy.interpolate import RegularGridInterpolator
+#from scipy.interpolate import RegularGridInterpolator
 import os.path
 import pickle
-import cupy as cp
+#import cupy as cp
 
 class RunProcessing(QtCore.QObject):
     sig = QtCore.pyqtSignal()
